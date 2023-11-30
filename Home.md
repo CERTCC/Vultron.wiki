@@ -1,7 +1,7 @@
 Welcome to the Vultron wiki!
 
 
-# Style Guide
+# Markdown Style Guide
 
 - use asterisks for `*emphasis*` &rarr; *emphasis*
 - use asterisks for `**strong**` &rarr; **strong**
