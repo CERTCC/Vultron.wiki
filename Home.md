@@ -19,3 +19,7 @@ $ markdownlint-cli2 --config .markdownlint-cli2.yaml --fix "**/*.md" "#node_modu
 ```
 
 The config file rules are explained in the [markdownlint-cli2 documentation](https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md).
+
+# Publication
+
+There is a github workflow that watches the `publish` branch. Most PRs for development should be made against the `main` branch, and then we'll push `main` to `publish` when we tag a release. This is a manual process for now.
